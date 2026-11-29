@@ -14,6 +14,8 @@ https://imgur.com/Ac67HuH <br>
 
 ## Build: <br>
 1. `cargo build --release`
+or if you're too lazy
+https://github.com/0xCiel/FastInclude/releases/download/build/FastIncludeForVisualStudio.exe
 
 
 ## Usage: <br>
