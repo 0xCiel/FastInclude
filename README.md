@@ -19,4 +19,5 @@ https://github.com/0xCiel/FastInclude/releases/download/build/FastIncludeForVisu
 
 
 ## Usage: <br>
-`FastIncludeForVisualStudio.exe <project.vcxproj> <file|folder|file, file..|folder, folder..>`
+`FastIncludeForVisualStudio.exe [-e] <project.vcxproj> <file|folder|file, file..|folder, folder..>` <br>
+add `-e` at the first argument if you want to exclude 
