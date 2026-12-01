@@ -21,3 +21,12 @@ https://github.com/0xCiel/FastInclude/releases/download/build/FastIncludeForVisu
 ## Usage: <br>
 `FastIncludeForVisualStudio.exe [-e] <project.vcxproj> <file|folder|file, file..|folder, folder..>` <br>
 add `-e` at the first argument if you want to exclude 
+
+
+## Visual Studio Extension <br>
+this one is just a quick wrapper cuz I couldn't bother writing it again in c# 
+
+Showcase: <br>
+https://github.com/user-attachments/assets/33180c13-73ba-450c-9f29-608057bf7357
+
+check release to download it
